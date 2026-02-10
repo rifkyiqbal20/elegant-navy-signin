@@ -1,0 +1,148 @@
+:root {
+    --primary-blue: #1a4b8c;
+    --dark-blue: #0d2c54;
+    --light-blue: #3a7bd5;
+    --bg-outside: #1e60c4;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+
+body {
+    background: var(--bg-outside);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container {
+    width: 900px;
+    height: 550px;
+    background: white;
+    border-radius: 25px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+}
+
+/* --- SISI KIRI (WELCOME) --- */
+.welcome-section {
+    flex: 1;
+    background: linear-gradient(135deg, var(--light-blue), var(--primary-blue));
+    color: white;
+    position: relative;
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Ornamen Lingkaran Abstrak */
+.circle-top {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    top: -150px;
+    left: -100px;
+}
+
+.circle-bottom {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    bottom: -50px;
+    right: -30px;
+}
+
+.welcome-content { z-index: 2; }
+.welcome-content h1 { font-size: 42px; letter-spacing: 2px; margin-bottom: 5px; }
+.welcome-content h3 { font-size: 16px; font-weight: 300; margin-bottom: 20px; opacity: 0.9; }
+.welcome-content p { font-size: 13px; line-height: 1.6; opacity: 0.8; }
+
+/* --- SISI KANAN (LOGIN) --- */
+.login-section {
+    flex: 1;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.login-box { width: 100%; }
+.login-box h2 { font-size: 32px; color: #333; margin-bottom: 10px; }
+.subtitle { font-size: 12px; color: #888; margin-bottom: 30px; }
+
+/* Input Styling */
+.input-field {
+    background: #f0f4f8;
+    padding: 12px 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.input-field i { color: #555; margin-right: 15px; font-size: 18px; }
+.input-field input {
+    background: transparent;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+.show-btn {
+    font-size: 11px;
+    font-weight: bold;
+    color: var(--primary-blue);
+    cursor: pointer;
+    position: absolute;
+    right: 15px;
+}
+
+/* Options */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.checkbox-container { color: #666; cursor: pointer; }
+.forgot-link { color: var(--primary-blue); text-decoration: none; font-weight: bold; }
+
+/* Buttons */
+.btn-signin {
+    width: 100%;
+    padding: 14px;
+    background: var(--dark-blue);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-signin:hover { background: var(--primary-blue); }
+
+.or-text { text-align: center; margin: 15px 0; color: #bbb; font-size: 12px; }
+
+.btn-other {
+    width: 100%;
+    padding: 12px;
+    background: white;
+    color: #333;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signup-footer { text-align: center; margin-top: 30px; font-size: 12px; color: #888; }
+.signup-footer a { color: var(--primary-blue); text-decoration: none; font-weight: bold; }
